@@ -273,6 +273,65 @@ strong { display: block; font-size: 1.0625rem; font-weight: var(--semibold); mar
 
 /* Technology and evidence */
 .challenge { border-bottom: 1px solid var(--line); }
+.comparison {
+    margin-top: clamp(3rem, 6vw, 5rem);
+    padding: clamp(1.25rem, 4vw, 3.5rem);
+    border: 1px solid var(--line);
+    border-radius: var(--frame-radius);
+    background: var(--paper);
+}
+.comparison-header { margin-bottom: clamp(1.25rem, 3vw, 2rem); }
+.comparison-header p { max-width: 62ch; margin-top: .75rem; }
+.comparison-table {
+    width: 100%;
+    table-layout: fixed;
+    border-spacing: 0;
+    color: var(--body);
+    text-align: left;
+    font-size: var(--type-small);
+    line-height: 1.5;
+}
+.comparison-table :is(th, td) {
+    padding: .8rem clamp(.75rem, 2vw, 1.25rem);
+    vertical-align: middle;
+}
+.comparison-table th { color: var(--ink); font-weight: var(--semibold); overflow-wrap: anywhere; }
+.comparison-table thead th { border-bottom: 1px solid var(--line); }
+.comparison-feature { width: 22%; }
+.comparison-table .comparison-alzhai {
+    background: var(--ice);
+    color: var(--teal);
+    font-weight: var(--semibold);
+}
+.comparison-table thead .comparison-alzhai {
+    background: var(--petrol);
+    color: var(--white);
+    border-radius: .75rem .75rem 0 0;
+}
+.comparison-table tbody tr + tr > * { border-top: 1px solid var(--line); }
+.comparison-table tbody tr:last-child .comparison-alzhai { border-radius: 0 0 .75rem .75rem; }
+.comparison .note { margin: 1.1rem 0 0; }
+
+@media (max-width: 760px) {
+    .comparison { padding-inline: clamp(.85rem, 4vw, 1.25rem); }
+    .comparison-table { display: block; }
+    .comparison-table :is(thead, tbody) { display: block; }
+    .comparison-table tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .comparison-table :is(th, td) { padding: .6rem; }
+    .comparison-table .comparison-feature {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        clip-path: inset(50%);
+        overflow: hidden;
+    }
+    .comparison-table tbody th { grid-column: 1 / -1; padding-inline: 0; padding-bottom: .35rem; }
+    .comparison-table tbody tr + tr { margin-top: .5rem; border-top: 1px solid var(--line); }
+    .comparison-table tbody tr + tr > * { border-top: 0; }
+    .comparison-table tbody tr .comparison-alzhai { border-radius: .55rem; }
+}
+
 #applications > header { display: grid; justify-items: start; text-align: left; gap: .55rem; }
 #applications .label { margin: 0; }
 #technology .intro { padding-block: calc(var(--space) * .72); }

@@ -88,6 +88,49 @@
             </div>
         </div>
     </section>
+    <section class="container comparison" aria-labelledby="comparison-title">
+        <header class="comparison-header">
+            <h2 id="comparison-title">What sets AlzhAI apart</h2>
+            <p>Two ways to assess progression from mild cognitive impairment to Alzheimer’s dementia, with flexible prediction horizons.</p>
+        </header>
+        <table class="comparison-table" role="table" aria-labelledby="comparison-title" aria-describedby="comparison-note">
+            <thead role="rowgroup">
+                <tr role="row">
+                    <th scope="col" role="columnheader" class="comparison-feature">Feature</th>
+                    <th scope="col" role="columnheader" class="comparison-alzhai">AlzhAI</th>
+                    <th scope="col" role="columnheader">Other technologies</th>
+                </tr>
+            </thead>
+            <tbody role="rowgroup">
+                <tr role="row">
+                    <th scope="row" role="rowheader">Prediction horizon</th>
+                    <td role="cell" class="comparison-alzhai">Multiple horizons up to five years</td>
+                    <td role="cell">Five-year horizon</td>
+                </tr>
+                <tr role="row">
+                    <th scope="row" role="rowheader">Model inputs</th>
+                    <td role="cell" class="comparison-alzhai">Clinical data alone, or clinical data with MRI and optional APOE</td>
+                    <td role="cell">Clinical data and MRI required</td>
+                </tr>
+                <tr role="row">
+                    <th scope="row" role="rowheader">Population</th>
+                    <td role="cell" class="comparison-alzhai">Mild cognitive impairment (MCI)</td>
+                    <td role="cell">MCI or amnestic MCI, depending on the technology</td>
+                </tr>
+                <tr role="row">
+                    <th scope="row" role="rowheader">Interpretability</th>
+                    <td role="cell" class="comparison-alzhai">Shows which inputs drive each risk estimate</td>
+                    <td role="cell">Input-level explanations not documented</td>
+                </tr>
+                <tr role="row">
+                    <th scope="row" role="rowheader">Calibration</th>
+                    <td role="cell" class="comparison-alzhai">Risk estimates calibrated to observed outcomes</td>
+                    <td role="cell">Similarity scores based on reference groups</td>
+                </tr>
+            </tbody>
+        </table>
+        <p id="comparison-note" class="note">Comparison based on public FDA documentation for two MRI-based prognostic technologies.</p>
+    </section>
     <section class="container space split" id="applications">
         <header>
             <p class="label">Applications</p>
